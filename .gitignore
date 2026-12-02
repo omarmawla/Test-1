@@ -1,0 +1,21 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Django-generated local data
+*.sqlite3
+db.sqlite3
+
+# Environment and editor settings
+.env
+.env.*
+.vscode/
+.idea/
+
+# Collected/static build output
+staticfiles/
