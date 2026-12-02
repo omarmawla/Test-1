@@ -1,6 +1,6 @@
 {% extends 'Base/base.html' %}
 {% load static %}
-{% block title %} Secret Coder : Online Courses {% endblock %}
+{% block title %} Home {% endblock %}
 {% block body %}
  <!-- Carousel Start -->
     <div class="container-fluid p-0 mb-4">
@@ -18,9 +18,9 @@
                                     online courses with certificates</h1>
                                 <p class=" text-white mb-4 pb-2">Explore a wide range of courses designed to enhance
                                     your expertise in technology, business, arts, and more. Start learning today!</p>
-                                <a href="about.html"
+                                <a href="{% url 'home:about' %}"
                                     class="btn btn-primary py-md-3 px-md-5 me-3 animated slideInLeft">Read More</a>
-                                <a href="signup.html" class="btn btn-light py-md-3 px-md-5 animated slideInRight">Join
+                                <a href="{% url 'accounts:signup' %}" class="btn btn-light py-md-3 px-md-5 animated slideInRight">Join
                                     Now</a>
                             </div>
                         </div>
@@ -40,9 +40,9 @@
                                 </h1>
                                 <p class=" text-white mb-4 pb-2">Engage with interactive lessons, quizzes, and
                                     projects. Experience hands-on learning that keeps you motivated and inspired.</p>
-                                <a href="about.html"
+                                <a href="{% url 'home:about' %}"
                                     class="btn btn-primary py-md-3 px-md-5 me-3 animated slideInLeft">Read More</a>
-                                <a href="signup.html" class="btn btn-light py-md-3 px-md-5 animated slideInRight">Join
+                                <a href="{% url 'accounts:signup' %}" class="btn btn-light py-md-3 px-md-5 animated slideInRight">Join
                                     Now</a>
                             </div>
                         </div>
@@ -144,7 +144,7 @@
                             <p class="mb-0"><i class="fa fa-arrow-right me-2"></i>Certification and Recognition</p>
                         </div>
                     </div>
-                    <a class="btn text-light py-3 px-5 mt-2" href="about.html">Read More</a>
+                    <a class="btn text-light py-3 px-5 mt-2" href="{% url 'home:about' %}">Read More</a>
                 </div>
             </div>
         </div>
@@ -160,7 +160,7 @@
                     <p class="mb-4">Start your online learning journey at Great Learning Academy for free with our
                         short-term basic courses across various in-demand domains.</p>
 
-                    <a class="btn text-light py-3 px-5 mt-2" href="signup.html">Start For Free</a>
+                    <a class="btn text-light py-3 px-5 mt-2" href="{% url 'accounts:signup' %}">Start For Free</a>
                 </div>
                 <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s" style="min-height: 400px;">
                     <div class="position-relative h-100">
@@ -282,7 +282,7 @@
                         </div>
                         <div class="p-2 pb-0">
 
-                            <h5 class="mb-1"><a href="single.html" class="text-dark">HTML Course for Beginners </a></h5>
+                            <h5 class="mb-1"><a href="{% url 'courses:course_detail' %}" class="text-dark">HTML Course for Beginners </a></h5>
                         </div>
                         <div class="d-flex">
                             <small class="flex-fill text-center py-1 px-2"><i class="fa fa-star text-warning me-2"></i>
@@ -649,7 +649,7 @@
         </div>
     </div>
     <div class="container text-center">
-        <a class="btn text-light py-3 px-5 mt-2 mb-5" href="courses.html">All Courses</a>
+        <a class="btn text-light py-3 px-5 mt-2 mb-5" href="{% url 'courses:courses' %}">All Courses</a>
     </div>
     <!-- Courses End -->
     <!-- Banner-2 Start -->
@@ -671,7 +671,7 @@
                         <p class="mb-4 text-white">Instructors from around the world teach millions of learners on Udemy. We provide
                             the tools and skills to teach what you love.</p>
     
-                        <a class="btn text-light py-3 mt-2" href="instructor.html">Start Teaching Today</a>
+                        <a class="btn text-light py-3 mt-2" href="{% url 'team:instructor' %}">Start Teaching Today</a>
                     </div>
     
                 </div>
